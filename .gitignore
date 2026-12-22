@@ -1,0 +1,32 @@
+# Ambientes e caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+.python-version
+
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+
+# Tokens do Garmin Connect — nunca versionar
+.garminconnect/
+garmin_tokens.json
+oauth1_token.json
+oauth2_token.json
+*.token
+
+# macOS
+.DS_Store
